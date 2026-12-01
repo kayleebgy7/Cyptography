@@ -1,40 +1,29 @@
 import java.util.Scanner;
 public class CodeReader {
 
-    public char newLetter (char letter, int shift) {
-        int shifted = (letter - 'A' + shift) % 26;
-        char newLetter = (char)('A' + shifted);
-        return newLetter;
-    }
+public static void main (String[] args){
+    Scanner input = new Scanner(System.in);
+    System.out.print("Enter a string to be converted: ");
+    String[] message = {input.nextLine()};
+    
+    System.out.print("How many values do you want the message to be shifted: ");
+    int shift = input.nextInt();
 
+    
+}    
 
-    public String newMessage(String message, int shift) {
-        String result = "";
-
-        for (int i = 0; i = message.length(); i ++) {
-            char letter = message.charAt(i);
-
-            if (letter >= 'A' && letter <= 'Z') {
-                int numShifted = (letter - 'A' + shift) % 26;
-                char newLetter = (char)('A' + shifted);
-                result += newLetter; 
-            }
-            else {
-                result += newLetter;
-            }
+public String newMessage(String[] message, int shift) {
+    String result = "";
+    for (int x = 0; x < message.length; x++) {
+        char letter = message.charAt(x);
+        
+        if (letter >= 'A' && letter <= 'Z') {
+            // cast a int to a char because of unicode
+            char newShift = (char)(letter - 'A' + shift);
+            //add code here for the array type
         }
-        return result;
     }
-
-
-    public static void main(String[] args) {
-        Scanner input = new Scanner(System.in);
-        System.out.println("Enter a statement that you would like to be decoded: ");
-        String message = input.nextLine();
-        System.out.println("How many would you like it to be shifted: ");
-        int shift = input.nextInt();
-
-        System.out.println(newMessage(message,shift));
-        }
-       }
+    return result;
+}
+}
     
