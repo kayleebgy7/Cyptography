@@ -2,28 +2,27 @@ import java.util.Scanner;
 public class CodeReader {
 
 public static void main (String[] args){
+    
     Scanner input = new Scanner(System.in);
     System.out.print("Enter a string to be converted: ");
-    String[] message = {input.nextLine()};
+    String message = input.nextLine().toLowerCase();
     
-    System.out.print("How many values do you want the message to be shifted: ");
-    int shift = input.nextInt();
-
     
-}    
+    input.close();
+    char[] alphabet = {'a', 'b', 'c', 'd', 'e', 'f', 'g', 'h', 'i', 'j', 'k', 'l', 'm', 'n', 'o', 'p', 'q', 'r', 's', 't', 'u', 'v', 'w', 'x', 'y', 'z'};
 
-public String newMessage(String[] message, int shift) {
-    String result = "";
-    for (int x = 0; x < message.length; x++) {
-        char letter = message.charAt(x);
-        
-        if (letter >= 'A' && letter <= 'Z') {
-            // cast a int to a char because of unicode
-            char newShift = (char)(letter - 'A' + shift);
-            //add code here for the array type
+    for (char letter : alphabet) {
+    String cipheredString= "";
+        int shift = letter - 'a';
+        for(int i = 0; i < message.length(); i++) {
+        char currentChar = message.charAt(i);
+        char cipheredChar = (char)((currentChar - 'a' + shift) % 26 + 'a');
+        cipheredString +=cipheredChar;
         }
-    }
-    return result;
-}
+  System.out.println(cipheredString);  
 }
     
+}   
+} 
+
+
