@@ -1,6 +1,6 @@
 import java.util.Scanner;
-import java.io.File;
-import java.io.FileNotFoundException;
+// import java.io.File;
+// import java.io.FileNotFoundException;
 public class CodeReader {
 
 public static void main (String[] args){
@@ -52,27 +52,27 @@ for (int x = 0; x < message.length(); x+=4){
 System.out.print(result);
  
 
-System.out.println();
+// System.out.println();
 
-String filename = "text.txt";
-Scanner scanner = new Scanner(new File(filename));
+// String filename = "text.txt";
+// Scanner scanner = new Scanner(new File(filename));
 
-int totalWords = 0;
-while(scanner.hasNext()) {
-    scanner.next();
-    totalWords++;
-}
-scanner.close();
+// int totalWords = 0;
+// while(scanner.hasNext()) {
+//     scanner.next();
+//     totalWords++;
+// }
+// scanner.close();
 
-String[] words = new String[totalWords];
-int duplicate = 0;
-String mostDuplicateWord = ""; 
+// String[] words = new String[totalWords];
+// int duplicate = 0;
+// String mostDuplicateWord = ""; 
  
-for (int index = 0; index < words.length; index++) {
-    String currentWord = words[index];
+// for (int index = 0; index < words.length; index++) {
+//     String currentWord = words[index];
 
     
-}
+// }
 
 }
 }
